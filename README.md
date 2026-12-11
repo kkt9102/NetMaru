@@ -8,14 +8,14 @@
 
 ### Windows 11
 
-- [Windows 1.1.6 x64 — Intel·AMD](https://github.com/kkt9102/NetMaru/releases/download/v1.1.6-windows/NetMaru-1.1.6-windows-x64.zip)
-- [Windows 1.1.6 ARM64 — Snapdragon·Windows ARM VM](https://github.com/kkt9102/NetMaru/releases/download/v1.1.6-windows/NetMaru-1.1.6-windows-arm64.zip)
+- [Windows 1.1.7 x64 — Intel·AMD](https://github.com/kkt9102/NetMaru/releases/download/v1.1.7-windows/NetMaru-1.1.7-windows-x64.zip)
+- [Windows 1.1.7 ARM64 — Snapdragon·Windows ARM VM](https://github.com/kkt9102/NetMaru/releases/download/v1.1.7-windows/NetMaru-1.1.7-windows-arm64.zip)
 
 ZIP을 풀고 `NetMaru-Setup-*.exe`를 실행하세요. 업데이트할 때는 실행 중인 넷마루를 종료한 후 새 설치파일을 실행합니다. 저장한 SSH 연결과 계산 기록은 유지됩니다. Windows 설치파일은 Authenticode 서명이 없습니다.
 
-Windows판은 실시간 트래픽·핑 그래프, 주소 계산, 네트워크 진단, 명령어 안내, 앱 정보 탭을 제공합니다. SSH·SFTP에는 Windows OpenSSH 클라이언트가 필요합니다. **서버 관리 → SFTP 탐색기**에서 서버 키가 등록된 저장 연결을 선택해 폴더를 조회할 수 있습니다. 비밀번호 인증, 전송, 파일 변경은 SFTP 콘솔에서 진행합니다.
+Windows판은 실시간 트래픽·핑 그래프, 주소 계산, 네트워크 진단, 명령어 안내, 앱 정보 탭을 제공합니다. SSH·SFTP에는 Windows OpenSSH 클라이언트가 필요합니다. **서버 관리 → SSH 클라이언트**의 **터미널 / 서버 대시보드 / SFTP 파일** 탭에서 인증과 명령 입력을 앱 안에서 진행할 수 있습니다. **SFTP 탐색기**는 서버 키가 등록된 저장 연결의 폴더를 조회하며, 전송과 파일 변경은 내장 SFTP 터미널에서 진행합니다.
 
-[Windows SHA-256 체크섬](https://github.com/kkt9102/NetMaru/releases/download/v1.1.6-windows/SHA256SUMS-Windows)
+[Windows SHA-256 체크섬](https://github.com/kkt9102/NetMaru/releases/download/v1.1.7-windows/SHA256SUMS-Windows)
 
 ### macOS
 
@@ -111,6 +111,12 @@ NetMaru의 독립 작성 코드와 문서는 **MIT License**입니다. 라이선
 [개인정보·라이선스 점검 결과](REVIEW.md)와 [외부 구성요소 고지](THIRD_PARTY_NOTICES.md)를 참고하세요. 자체 텔레메트리나 배포본의 개인키 포함 증거는 확인하지 않았지만, 법률·계약 전체의 준수 또는 취약점 부재를 보증하는 점검은 아닙니다.
 
 ## 버전
+
+### 1.1.7 (Windows)
+
+- SSH·SFTP 연결에 앱 내장 터미널을 추가했습니다. 인증, 명령 입력과 오류 확인을 앱 안에서 할 수 있습니다.
+- 맥판과 같이 SSH 클라이언트 화면을 터미널, 서버 대시보드, SFTP 파일 탭으로 구성했습니다. 별도 창은 **외부 콘솔**에서 열 수 있습니다.
+- x64·ARM64 교차 빌드, 한글·ANSI 처리, 설치 ZIP 검증을 마쳤습니다. 실제 Windows 접속과 화면 조작은 미검증입니다.
 
 ### 1.1.6 (macOS · Windows)
 
